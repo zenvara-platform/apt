@@ -1,16 +1,16 @@
 Package: zen
 Priority: optional
 Section: 
-Installed-Size: 12147
+Installed-Size: 12671
 Maintainer: Zenvara <packages@zenvara.ai>
 Architecture: amd64
-Version: 1.1.0
-Filename: pool/main/z/zen/zen_1.1.0_amd64.deb
-Size: 5941346
-MD5sum: 8caca11d67536117948a26e54316f68b
-SHA1: 65dfb227d670f82b0232f77ae814e4525b22f976
-SHA256: 554ea5aecb1c0ac8bb0bcb9bc0d3cf3e156a42a7b34b133bfec434586b0bc849
-SHA512: cc064b6621dd21d296a86675ae0c4166498f9a40fd1fc89c1d02bd2bb55621b64c46cfcc76473d6da8efcff9a0e3c9b63cd235e6b3f7cf45ccc532b20adbf411
+Version: 1.2.0
+Filename: pool/main/z/zen/zen_1.2.0_amd64.deb
+Size: 6190620
+MD5sum: 1b3e52465882deb1badd8d8e063b70c6
+SHA1: bd8af7aeafdc8cf6b3e7338410092de10f13c0ff
+SHA256: 38fa1c76d8797c0308d3fb4a8f21671e5fa914116ffa34a3449b8a4c5572e876
+SHA512: 163df955dafefda1a45752cc4f3359721391b9d65f54aabaf60dffbbfb320c9bb02a2c1ad158a9746fb88c427b4fb8fab1e45be2e8a8d286d24cea002aa140af
 Description: Lightweight cross-platform CLI for Zenvara — one native binary to install, run, and operate Zenvara.
 Homepage: https://github.com/zenvara-platform/cli
 
